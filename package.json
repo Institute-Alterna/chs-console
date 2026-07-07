@@ -1,0 +1,59 @@
+{
+  "name": "@institute-alterna/chs-console",
+  "version": "0.0.0-noctis.1",
+  "description": "Management platform for Computing Honour Society chapters",
+  "private": true,
+  "homepage": "https://github.com/Institute-Alterna/chs-console#readme",
+  "bugs": {
+    "url": "https://github.com/Institute-Alterna/chs-console/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Institute-Alterna/chs-console.git"
+  },
+  "license": "MIT",
+  "author": "Institute Alterna",
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^25.9.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5.2.0",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.6",
+    "jsdom": "^29.1.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6"
+  },
+  "overrides": {
+    "@babel/core": ">=7.29.6",
+    "@swc/helpers": "0.5.18",
+    "js-yaml": ">=4.2.0",
+    "minimatch": ">=10.2.3",
+    "postcss": "^8.5.15",
+    "undici": "7.28.0"
+  }
+}
